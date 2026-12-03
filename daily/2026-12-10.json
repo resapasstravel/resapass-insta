@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-10",
+  "type": "carousel",
+  "photo_url": "https://raw.githubusercontent.com/resapasstravel/resapass-insta/main/posts/2026-12-10/1.jpg",
+  "caption": "Most people see Sintra on a day trip from Lisbon. Staying a night changes everything: the palaces in the morning before the crowds.\n\nWant to be in the middle of it? Sintra Vila. Arriving by train? Estefânia. Calm evenings? São Pedro de Penaferrim. Vineyards and green hills? Colares. Ocean views? Azenhas do Mar.\n\nSend this to the person you'd go with.\n\n#sintra #portugal #portugaltravel",
+  "carousel": [
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/resapasstravel/resapass-insta/main/posts/2026-12-10/1.jpg"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/resapasstravel/resapass-insta/main/posts/2026-12-10/2.jpg"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/resapasstravel/resapass-insta/main/posts/2026-12-10/3.jpg"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/resapasstravel/resapass-insta/main/posts/2026-12-10/4.jpg"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/resapasstravel/resapass-insta/main/posts/2026-12-10/5.jpg"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/resapasstravel/resapass-insta/main/posts/2026-12-10/6.jpg"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/resapasstravel/resapass-insta/main/posts/2026-12-10/7.jpg"
+    }
+  ]
+}

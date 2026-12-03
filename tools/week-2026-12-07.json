@@ -1,0 +1,98 @@
+[
+  {
+    "id": "w10-01",
+    "date": "2026-12-07",
+    "type": "carousel",
+    "slides": [
+      {"tpl": "photo", "image": "p123.jpg", "kicker": "Booking basics", "title": "Hotel stars|what they really measure", "body": "Facilities, not how good your stay is."},
+      {"tpl": "point", "n": "01", "title": "Stars count facilities.", "body": "Things like room size, reception hours, a restaurant or room service."},
+      {"tpl": "point", "n": "02", "title": "Each country has its rules.", "body": "Systems differ from country to country, and some regions use their own."},
+      {"tpl": "point", "n": "03", "title": "Not always official.", "body": "In some places stars are self-declared or set by a private body."},
+      {"tpl": "point", "n": "04", "title": "Stars are not reviews.", "body": "A guest score tells you how people felt. Stars tell you what the hotel has."},
+      {"tpl": "point", "n": "05", "title": "A small hotel can shine.", "body": "A 3-star with great reviews can beat a tired 5-star for your trip."},
+      {"tpl": "point", "n": "06", "title": "Read both, then choose.", "body": "Use stars to filter, reviews and photos to decide."},
+      {"tpl": "cta", "title": "Stars to filter. Reviews to pick.", "body": "Compare 2M+ hotels on Resapass. Link in bio."}
+    ],
+    "caption": "Four stars in one country is not always four stars in the next.\n\nHotel stars mostly measure facilities: room size, reception hours, a restaurant, room service. The rules change from country to country, and in some places stars are self-declared. Guest reviews tell you something different: how the stay actually felt. Use stars to filter, then let reviews and photos decide.\n\nSave this for your next booking.\n\n#hotelbooking #traveltips #hoteltips"
+  },
+  {
+    "id": "w10-02",
+    "date": "2026-12-08",
+    "type": "reel",
+    "caption": "Found the right room but not 100% sure about the dates? Book it anyway.\n\nMost rooms on Resapass come with free cancellation until a set date. Book early, keep your plans open, and check the cancellation deadline in your booking details.\n\nSave a room for your next trip. Link in bio.\n\n#freecancellation #hotelbooking #travelsmart",
+    "scenes": [
+      {"image": "p007.jpg", "kicker": "Free cancellation", "title": "Book now.|Decide later.", "body": "Keep your plans open."},
+      {"image": "p126.jpg", "title": "Free cancellation", "body": "On most rooms, until the date shown."},
+      {"image": "p017.jpg", "title": "Check the deadline.", "body": "It's in your booking details."}
+    ],
+    "end": {"title": "Book early.|Stay flexible.", "body": "Find your room on Resapass. Link in bio."}
+  },
+  {
+    "id": "w10-03",
+    "date": "2026-12-09",
+    "type": "carousel",
+    "slides": [
+      {"tpl": "photo", "image": "p013.jpg", "kicker": "Save this before you book", "title": "Winter city break|6 things to check", "body": "Short days, cold nights, busy weekends."},
+      {"tpl": "point", "n": "01", "title": "Stay central.", "body": "Daylight is short. A central hotel means less time walking in the dark and cold."},
+      {"tpl": "point", "n": "02", "title": "Check the holidays.", "body": "Many museums and shops close on 25 December and 1 January. Plan around them."},
+      {"tpl": "point", "n": "03", "title": "Book market weekends early.", "body": "Cities known for Christmas markets get busy on December weekends."},
+      {"tpl": "point", "n": "04", "title": "Read reviews for heating.", "body": "Search the reviews for \"cold\" or \"heating\" before you pick an older building."},
+      {"tpl": "point", "n": "05", "title": "Near public transport.", "body": "On a rainy or icy day, a metro or tram stop close by makes a big difference."},
+      {"tpl": "point", "n": "06", "title": "Ask about luggage storage.", "body": "Late flight home? Many hotels can keep your bags after checkout."},
+      {"tpl": "cta", "title": "Cold outside, easy trip.", "body": "Compare city hotels on Resapass. Link in bio."}
+    ],
+    "caption": "A city in winter can be the best version of it, if the hotel is right.\n\nStay central because the days are short, check which places close on 25 December and 1 January, book Christmas market weekends early, read the reviews for heating, stay near a metro or tram stop and ask if the hotel can keep your bags on your last day.\n\nSave this for your winter trip.\n\n#citybreak #wintertravel #traveltips"
+  },
+  {
+    "id": "w10-04",
+    "date": "2026-12-10",
+    "type": "carousel",
+    "slides": [
+      {"tpl": "photo", "image": "p045.jpg", "kicker": "Town guide", "title": "Sintra|where to stay, by vibe", "body": "5 areas, 5 different trips."},
+      {"tpl": "place", "n": "01", "title": "Sintra Vila", "tag": "Historic & central", "body": "The old town around the National Palace, close to cafes and the paths up to the palaces."},
+      {"tpl": "place", "n": "02", "title": "Estefânia", "tag": "Easy arrivals", "body": "Next to the train station from Lisbon, a short walk from the old town."},
+      {"tpl": "place", "n": "03", "title": "São Pedro de Penaferrim", "tag": "Quieter & local", "body": "A village feel just east of the centre, with local restaurants and calm evenings."},
+      {"tpl": "place", "n": "04", "title": "Colares", "tag": "Countryside & wine", "body": "Green, rural and known for its local wine, between the hills and the coast."},
+      {"tpl": "place", "n": "05", "title": "Azenhas do Mar", "tag": "Ocean views", "body": "A small village on the cliffs, with houses stacked above the Atlantic."},
+      {"tpl": "cta", "title": "Which one is yours?", "body": "Compare Sintra hotels on Resapass. Link in bio."}
+    ],
+    "caption": "Most people see Sintra on a day trip from Lisbon. Staying a night changes everything: the palaces in the morning before the crowds.\n\nWant to be in the middle of it? Sintra Vila. Arriving by train? Estefânia. Calm evenings? São Pedro de Penaferrim. Vineyards and green hills? Colares. Ocean views? Azenhas do Mar.\n\nSend this to the person you'd go with.\n\n#sintra #portugal #portugaltravel"
+  },
+  {
+    "id": "w10-05",
+    "date": "2026-12-11",
+    "type": "reel",
+    "caption": "Cold weekend ahead? Some of the best hotel time happens indoors.\n\nA warm pool, a sauna, a robe and nowhere to be. Tip: if the spa matters to you, check that the pool is indoor and heated, and book any treatments early, weekend slots often go first.\n\nTag the person you'd take with you.\n\n#spaday #weekendmood #hotellife",
+    "scenes": [
+      {"image": "p132.jpg", "kicker": "Weekend mood", "title": "Cold outside?|Warm inside.", "body": "A pool day, even in December."},
+      {"image": "p124.jpg", "title": "Robe on. Phone off.", "body": "The spa is part of the trip."},
+      {"image": "p112.jpg", "title": "Check it's heated.", "body": "Tip: indoor or heated pool, in the details."}
+    ],
+    "end": {"title": "Slow weekend,|warm water.", "body": "Find your stay on Resapass. Link in bio."}
+  },
+  {
+    "id": "w10-06",
+    "date": "2026-12-12",
+    "type": "carousel",
+    "slides": [
+      {"tpl": "photo", "image": "p099.jpg", "kicker": "Travel hack", "title": "Special occasion?|Tell the hotel", "body": "A short note can make the stay."},
+      {"tpl": "point", "n": "01", "title": "Add it when you book.", "body": "Birthday, anniversary, honeymoon? Put it in the special requests note."},
+      {"tpl": "point", "n": "02", "title": "Keep it short and clear.", "body": "\"Celebrating our anniversary on 14 Feb\" is all the hotel needs."},
+      {"tpl": "point", "n": "03", "title": "Confirm before you go.", "body": "A quick message to the hotel a few days ahead makes sure the note was seen."},
+      {"tpl": "point", "n": "04", "title": "Ask for something specific.", "body": "A quiet room, a high floor or a later checkout is easier to arrange than \"anything\"."},
+      {"tpl": "point", "n": "05", "title": "It's a request, not a promise.", "body": "Hotels do what they can. Be kind at the desk and it often goes further."},
+      {"tpl": "point", "n": "06", "title": "Book extras yourself.", "body": "If a cake or flowers really matter, ask the hotel what it offers and book it."},
+      {"tpl": "cta", "title": "Make the date count.", "body": "Find the right hotel on Resapass. Link in bio."}
+    ],
+    "caption": "Birthday, anniversary, honeymoon? Tell the hotel.\n\nAdd a note to your booking, keep it short, and send a quick message a few days before you arrive. Ask for something specific like a quiet room or a later checkout. It's a request, not a promise, but a kind word at the desk often goes a long way.\n\nSave this for your next celebration trip.\n\n#travelhacks #hoteltips #couplestravel"
+  },
+  {
+    "id": "w10-07",
+    "date": "2026-12-13",
+    "type": "single",
+    "slides": [
+      {"tpl": "photo", "image": "p076.jpg", "kicker": "This or that", "title": "Christmas markets|or a quiet escape?", "body": "Lights, crowds and mulled wine, or somewhere calm with a book? Tell us in the comments."}
+    ],
+    "caption": "Lights, crowds and something warm to drink, or somewhere calm with a book and no plans?\n\nFor a December trip, which one are you? Tell us in the comments.\n\n#christmasmarkets #travelquestions #wintertravel"
+  }
+]
