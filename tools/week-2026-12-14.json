@@ -1,0 +1,98 @@
+[
+  {
+    "id": "w11-01",
+    "date": "2026-12-14",
+    "type": "carousel",
+    "slides": [
+      {"tpl": "photo", "image": "p147.jpg", "kicker": "Booking basics", "title": "Card hold|why the hotel blocks money", "body": "A hold is not a charge."},
+      {"tpl": "point", "n": "01", "title": "It's a pre-authorisation.", "body": "The hotel reserves an amount on your card at check-in. It is not taken yet."},
+      {"tpl": "point", "n": "02", "title": "It covers the extras.", "body": "Minibar, room service, parking or damage. Things not in your booking."},
+      {"tpl": "point", "n": "03", "title": "Even on a prepaid room.", "body": "Paid in advance? The hotel can still ask for a card to cover extras."},
+      {"tpl": "point", "n": "04", "title": "The amount varies.", "body": "Each hotel sets its own. Ask at check-in how much and for how long."},
+      {"tpl": "point", "n": "05", "title": "Careful with debit cards.", "body": "On a debit card the hold can block real money in your account until it's released."},
+      {"tpl": "point", "n": "06", "title": "Release takes a few days.", "body": "After checkout the hotel releases it, but your bank decides how fast it shows."},
+      {"tpl": "cta", "title": "No surprises at the desk.", "body": "Book your next hotel on Resapass. Link in bio."}
+    ],
+    "caption": "Checked in and your banking app shows less money than expected? That's usually a card hold.\n\nMany hotels place a pre-authorisation on your card at check-in to cover extras like the minibar, room service or parking, even when the room is already paid. The amount depends on the hotel, so ask at the desk. On a debit card it can block real money until it's released, and after checkout your bank decides how fast it disappears.\n\nSave this for your next check-in.\n\n#hoteltips #traveltips #hotelbooking"
+  },
+  {
+    "id": "w11-02",
+    "date": "2026-12-15",
+    "type": "reel",
+    "caption": "Two trips a year? You don't need a travel membership for that.\n\nResapass has no subscription and no yearly plan. You search, you book the room you want, and you pay for the room. No hidden fees, nothing to cancel later.\n\nFind your next stay. Link in bio.\n\n#hotelbooking #travelsmart #nosubscription",
+    "scenes": [
+      {"image": "p011.jpg", "kicker": "No subscription", "title": "Two trips a year?|No plan needed.", "body": "Book only when you travel."},
+      {"image": "p079.jpg", "title": "No yearly fee.", "body": "No membership to sign up for."},
+      {"image": "p002.jpg", "title": "Pay for the room.", "body": "No hidden fees. Nothing to cancel later."}
+    ],
+    "end": {"title": "Just book.|That's it.", "body": "Find your stay on Resapass. Link in bio."}
+  },
+  {
+    "id": "w11-03",
+    "date": "2026-12-16",
+    "type": "carousel",
+    "slides": [
+      {"tpl": "photo", "image": "p033.jpg", "kicker": "Save this before you book", "title": "New Year's Eve|6 things to check", "body": "The busiest night of the year."},
+      {"tpl": "point", "n": "01", "title": "Look for a minimum stay.", "body": "Around 31 December many hotels only accept bookings of 2 or 3 nights."},
+      {"tpl": "point", "n": "02", "title": "Read the cancellation rules.", "body": "Holiday dates often have stricter conditions. Check the deadline before you pay."},
+      {"tpl": "point", "n": "03", "title": "Is a gala dinner included?", "body": "Some hotels add a set dinner on 31 December. Check if it's part of the rate."},
+      {"tpl": "point", "n": "04", "title": "Plan the way back.", "body": "Taxis are hard to find after midnight. A hotel close to the action helps."},
+      {"tpl": "point", "n": "05", "title": "Want to sleep? Ask for quiet.", "body": "Rooms facing a square or the waterfront can be loud until late."},
+      {"tpl": "point", "n": "06", "title": "Check 1 January.", "body": "Shops, museums and some restaurants close. Plan a slow day."},
+      {"tpl": "cta", "title": "Start the year somewhere new.", "body": "Compare hotels on Resapass. Link in bio."}
+    ],
+    "caption": "Still deciding where to spend New Year's Eve? Check these before you book.\n\nMany hotels ask for a minimum stay around 31 December, holiday dates often come with stricter cancellation rules, and some add a set dinner to the rate. Think about how you'll get back after midnight, ask for a quiet room if you want to sleep, and remember that a lot of places close on 1 January.\n\nSave this for your New Year trip.\n\n#newyearseve #traveltips #hotelbooking"
+  },
+  {
+    "id": "w11-04",
+    "date": "2026-12-17",
+    "type": "carousel",
+    "slides": [
+      {"tpl": "photo", "image": "p028.jpg", "kicker": "City guide", "title": "Porto|where to stay, by vibe", "body": "5 areas, 5 different trips."},
+      {"tpl": "place", "n": "01", "title": "Ribeira", "tag": "Historic & riverside", "body": "Colourful houses on the Douro, in the old town listed by UNESCO."},
+      {"tpl": "place", "n": "02", "title": "Baixa", "tag": "Central & easy", "body": "Around Avenida dos Aliados and São Bento station, close to everything."},
+      {"tpl": "place", "n": "03", "title": "Cedofeita", "tag": "Creative & local", "body": "Galleries, small shops and cafes around Rua Miguel Bombarda."},
+      {"tpl": "place", "n": "04", "title": "Vila Nova de Gaia", "tag": "Port wine & views", "body": "Across the river, home to the port wine cellars and views of Ribeira."},
+      {"tpl": "place", "n": "05", "title": "Foz do Douro", "tag": "Ocean & calm", "body": "Where the river meets the Atlantic, with a seafront promenade."},
+      {"tpl": "cta", "title": "Which one is yours?", "body": "Compare Porto hotels on Resapass. Link in bio."}
+    ],
+    "caption": "Porto is small enough to walk, but where you sleep still changes the trip.\n\nFirst time and want the postcard? Ribeira. Want everything close? Baixa. Galleries and local cafes? Cedofeita. Port wine cellars and the best view of the old town? Vila Nova de Gaia. Sea air and quiet evenings? Foz do Douro.\n\nSend this to the person you'd go with.\n\n#porto #portugal #portugaltravel"
+  },
+  {
+    "id": "w11-05",
+    "date": "2026-12-18",
+    "type": "reel",
+    "caption": "Some cities are best seen through a tram window.\n\nIn Lisbon the old yellow trams climb the hills of the historic centre. Tip: the most famous line, tram 28, gets long queues, so ride it early in the morning or in the evening. And a hotel near a stop makes every day easier.\n\nSend this to the person you'd ride it with.\n\n#lisbon #citybreak #traveltips",
+    "scenes": [
+      {"image": "p098.jpg", "kicker": "Weekend mood", "title": "Slow city.|Yellow trams.", "body": "Lisbon, one hill at a time."},
+      {"image": "p046.jpg", "title": "Ride it early.", "body": "Popular lines get busy by mid-morning."},
+      {"image": "p058.jpg", "title": "Stay near a stop.", "body": "Easier days, fewer steep walks."}
+    ],
+    "end": {"title": "Hop on.|See the city.", "body": "Find your Lisbon hotel on Resapass. Link in bio."}
+  },
+  {
+    "id": "w11-06",
+    "date": "2026-12-19",
+    "type": "carousel",
+    "slides": [
+      {"tpl": "photo", "image": "p104.jpg", "kicker": "Travel hack", "title": "Split your stay|two hotels, one trip", "body": "Two places, one holiday."},
+      {"tpl": "point", "n": "01", "title": "One trip, two moods.", "body": "A few nights in the city, then a few by the sea or in the hills."},
+      {"tpl": "point", "n": "02", "title": "Move once, not five times.", "body": "Two hotels is a change of scene. More can turn the trip into packing."},
+      {"tpl": "point", "n": "03", "title": "Mind the gap in times.", "body": "Checkout is often in the morning, check-in in the afternoon. Plan the hours between."},
+      {"tpl": "point", "n": "04", "title": "Ask to leave your bags.", "body": "Many hotels keep luggage after checkout or before check-in."},
+      {"tpl": "point", "n": "05", "title": "Each stay has its rules.", "body": "Cancellation and payment can differ between the two. Check both bookings."},
+      {"tpl": "point", "n": "06", "title": "Save the best for last.", "body": "End on the calmer hotel, so the last days feel like a holiday."},
+      {"tpl": "cta", "title": "Two stays, one search.", "body": "Compare 2M+ hotels on Resapass. Link in bio."}
+    ],
+    "caption": "A week in one place, or two places in one week?\n\nSplitting your stay between two hotels gives you two moods in one trip: city then sea, town then countryside. Move once, not five times. Plan the hours between checkout and check-in, ask the hotel to keep your bags, check the rules of each booking, and end on the calmer stay.\n\nSave this for your next trip.\n\n#travelhacks #hoteltips #travelplanning"
+  },
+  {
+    "id": "w11-07",
+    "date": "2026-12-20",
+    "type": "single",
+    "slides": [
+      {"tpl": "photo", "image": "p012.jpg", "kicker": "This or that", "title": "Overwater villa|or beach villa?", "body": "Steps into the lagoon, or sand at your door? Tell us in the comments."}
+    ],
+    "caption": "Steps straight into the lagoon, or sand right outside your door?\n\nIf you could pick one for your next island trip, which would it be? Tell us in the comments.\n\n#overwatervilla #travelquestions #islandlife"
+  }
+]
