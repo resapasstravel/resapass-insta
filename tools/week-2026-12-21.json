@@ -1,0 +1,98 @@
+[
+  {
+    "id": "w12-01",
+    "date": "2026-12-21",
+    "type": "carousel",
+    "slides": [
+      {"tpl": "photo", "image": "p083.jpg", "kicker": "Booking basics", "title": "No-show|what it means for your room", "body": "Late is fine. Silent is not."},
+      {"tpl": "point", "n": "01", "title": "You booked, you didn't arrive.", "body": "If you never check in and never cancel, the hotel can mark you as a no-show."},
+      {"tpl": "point", "n": "02", "title": "It can cost you.", "body": "Depending on the rate, the hotel may charge the first night or the whole stay."},
+      {"tpl": "point", "n": "03", "title": "The other nights can go too.", "body": "Miss night one without a word and the hotel may release the rest of your booking."},
+      {"tpl": "point", "n": "04", "title": "Late is not a no-show.", "body": "Delayed flight or train? Tell the hotel your new arrival time so they keep the room."},
+      {"tpl": "point", "n": "05", "title": "Arriving a day later?", "body": "Get it confirmed in writing before the first night, not after."},
+      {"tpl": "point", "n": "06", "title": "Not going? Cancel anyway.", "body": "Before the deadline on a flexible rate, cancelling is free. A no-show usually isn't."},
+      {"tpl": "cta", "title": "Plans can move. Say so early.", "body": "Free cancellation on most rooms. Link in bio."}
+    ],
+    "caption": "Missed your first night? The hotel may think you're not coming at all.\n\nA no-show is a booking where the guest never arrives and never cancels. Depending on the rate, the hotel may charge one night or the full stay, and it may release the nights that are left. A delay is different: send your new arrival time and ask them to keep the room. If you're not going, cancel before the deadline instead of staying silent.\n\nSave this before your next trip.\n\n#hoteltips #traveltips #hotelbooking"
+  },
+  {
+    "id": "w12-02",
+    "date": "2026-12-22",
+    "type": "reel",
+    "caption": "A date to check, a name to correct, a question about your room?\n\nResapass support answers 7 days a week, weekends included. Keep your booking reference close when you write, it makes everything faster.\n\nFind your next stay. Link in bio.\n\n#hotelbooking #travelsupport #traveltips",
+    "scenes": [
+      {"image": "p096.jpg", "kicker": "7/7 support", "title": "Lost in the details?|Just ask us.", "body": "Questions are part of the trip."},
+      {"image": "p005.jpg", "title": "Dates, names, rooms.", "body": "Keep your booking reference close."},
+      {"image": "p004.jpg", "title": "7 days a week.", "body": "Weekends included."}
+    ],
+    "end": {"title": "You travel.|We answer.", "body": "Find your stay on Resapass. Link in bio."}
+  },
+  {
+    "id": "w12-03",
+    "date": "2026-12-23",
+    "type": "carousel",
+    "slides": [
+      {"tpl": "photo", "image": "p145.jpg", "kicker": "Save this for later", "title": "A hotel as a gift|6 things to get right", "body": "Booking for someone else."},
+      {"tpl": "point", "n": "01", "title": "Put their name on it.", "body": "The guest name should match the ID of the person who checks in, not yours."},
+      {"tpl": "point", "n": "02", "title": "Check the dates quietly.", "body": "Ask a partner, a friend or a colleague before you pick the weekend."},
+      {"tpl": "point", "n": "03", "title": "Choose a flexible rate.", "body": "A surprise can clash with real life. Free cancellation leaves room to change."},
+      {"tpl": "point", "n": "04", "title": "See what's left to pay.", "body": "City tax or extras may be due at the hotel. Tell them, or plan for it."},
+      {"tpl": "point", "n": "05", "title": "Mention the card.", "body": "Many hotels ask the guest for a card at check-in, even if the room is paid."},
+      {"tpl": "point", "n": "06", "title": "Hand over the confirmation.", "body": "Print it or forward it, with the address and the check-in time."},
+      {"tpl": "cta", "title": "Give a weekend away.", "body": "Compare 2M+ hotels on Resapass. Link in bio."}
+    ],
+    "caption": "Still missing a present? A weekend away never needs wrapping.\n\nIf you book a hotel for someone else, put the guest's name on the booking, check the dates with someone close to them, and choose a flexible rate in case they can't make it. Tell them what may be left to pay on site, remind them to bring a card for check-in, and give them the confirmation.\n\nSend this to someone who still has a gift to find.\n\n#giftideas #weekendaway #hotelbooking"
+  },
+  {
+    "id": "w12-04",
+    "date": "2026-12-24",
+    "type": "carousel",
+    "slides": [
+      {"tpl": "photo", "image": "p131.jpg", "kicker": "Island guide", "title": "Bali|where to stay, by vibe", "body": "5 areas, 5 different trips."},
+      {"tpl": "place", "n": "01", "title": "Ubud", "tag": "Green & cultural", "body": "Inland, among rice terraces, temples, art markets and yoga studios."},
+      {"tpl": "place", "n": "02", "title": "Seminyak", "tag": "Beach & going out", "body": "Restaurants, boutiques and beach clubs along a wide sunset beach."},
+      {"tpl": "place", "n": "03", "title": "Canggu", "tag": "Surf & cafes", "body": "Surf breaks, laptop-friendly cafes and a young, busy crowd."},
+      {"tpl": "place", "n": "04", "title": "Uluwatu", "tag": "Cliffs & waves", "body": "On the southern peninsula, with a clifftop temple and famous surf."},
+      {"tpl": "place", "n": "05", "title": "Sanur", "tag": "Calm & family", "body": "A quieter east coast, shallow water inside the reef and a long beach path."},
+      {"tpl": "cta", "title": "Which one is yours?", "body": "Compare Bali hotels on Resapass. Link in bio."}
+    ],
+    "caption": "Bali looks small on the map. On the road it isn't, so choose your base with care.\n\nRice terraces and temples? Ubud. Dinners and sunset on the beach? Seminyak. Surf and cafes? Canggu. Cliffs and big waves? Uluwatu. Calm water and easy days with kids? Sanur. Traffic can be slow, so many travellers split the trip between two areas. And pack for rain: the wet season usually runs from November to March.\n\nSend this to the person you'd go with.\n\n#bali #balitravel #wheretostay"
+  },
+  {
+    "id": "w12-05",
+    "date": "2026-12-25",
+    "type": "reel",
+    "caption": "Merry Christmas to everyone celebrating today.\n\nIf the day is slow, here's a nice way to spend ten minutes of it: pick one place you want to see next year, then pick a week. One place, one week. The rest can wait until tomorrow.\n\nTell us the place in the comments.\n\n#merrychristmas #traveldreams #nexttrip",
+    "scenes": [
+      {"image": "p037.jpg", "kicker": "25 December", "title": "Quiet day.|Time to dream.", "body": "Nothing to rush today."},
+      {"image": "p074.jpg", "title": "Pick one place.", "body": "Just one, for the year ahead."},
+      {"image": "p086.jpg", "title": "Then pick a week.", "body": "The rest can wait until tomorrow."}
+    ],
+    "end": {"title": "Happy holidays.|See you out there.", "body": "Your next stay is on Resapass. Link in bio."}
+  },
+  {
+    "id": "w12-06",
+    "date": "2026-12-26",
+    "type": "carousel",
+    "slides": [
+      {"tpl": "photo", "image": "p021.jpg", "kicker": "Travel hack", "title": "Paying abroad?|Choose local currency", "body": "One button on the card machine."},
+      {"tpl": "point", "n": "01", "title": "The question on the screen.", "body": "Abroad, a card machine may offer to charge you in your home currency."},
+      {"tpl": "point", "n": "02", "title": "It sounds helpful.", "body": "You see a familiar amount, but the exchange rate often includes a markup."},
+      {"tpl": "point", "n": "03", "title": "Pick the local currency.", "body": "Your own bank or card network then does the conversion, usually at a better rate."},
+      {"tpl": "point", "n": "04", "title": "Same thing at the ATM.", "body": "If it offers a conversion, decline it. You still get your cash."},
+      {"tpl": "point", "n": "05", "title": "Check your card first.", "body": "Some banks add a foreign transaction fee. Look it up before you leave."},
+      {"tpl": "point", "n": "06", "title": "Read before you tap.", "body": "At the hotel desk too, check the currency on the screen before you confirm."},
+      {"tpl": "cta", "title": "Keep more for the trip.", "body": "Compare hotels on Resapass. Link in bio."}
+    ],
+    "caption": "\"Pay in your home currency?\" On a card machine abroad, the better answer is usually no.\n\nThat offer is called dynamic currency conversion. You see a familiar amount, but the exchange rate often includes a markup. Choose the local currency and let your own bank or card network convert it. It works the same way at ATMs. Before you leave, check if your card charges a foreign transaction fee.\n\nSave this for your next trip abroad.\n\n#travelhacks #traveltips #travelmoney"
+  },
+  {
+    "id": "w12-07",
+    "date": "2026-12-27",
+    "type": "single",
+    "slides": [
+      {"tpl": "photo", "image": "p097.jpg", "kicker": "This or that", "title": "First trip of 2027|city or coast?", "body": "Museums and cafes, or a walk by the water? Tell us in the comments."}
+    ],
+    "caption": "The year is almost over, so let's talk about the next one.\n\nYour first trip of 2027: a city with museums and cafes, or a walk by the water? Some places, like Barcelona, give you both.\n\nCity or coast? Tell us in the comments.\n\n#travelquestions #travel2027 #citybreak"
+  }
+]
