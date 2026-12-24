@@ -1,0 +1,98 @@
+[
+  {
+    "id": "w13-01",
+    "date": "2026-12-28",
+    "type": "carousel",
+    "slides": [
+      {"tpl": "photo", "image": "p047.jpg", "kicker": "Booking basics", "title": "Two or three guests?|Why it changes the rate", "body": "Book for the real group."},
+      {"tpl": "point", "n": "01", "title": "A rate is set for a group.", "body": "Many hotels price a room for a set number of guests, not only for the room itself."},
+      {"tpl": "point", "n": "02", "title": "Add everyone when you search.", "body": "Adults and children, with ages. The price you see should match who really stays."},
+      {"tpl": "point", "n": "03", "title": "Children's ages matter.", "body": "Policies differ, and some hotels count older children as adults. Read the child policy."},
+      {"tpl": "point", "n": "04", "title": "Extra beds are not automatic.", "body": "A cot or an extra bed often needs a request, and it may cost extra at the hotel."},
+      {"tpl": "point", "n": "05", "title": "Every room has a maximum.", "body": "Room size and safety rules set a limit. Check the capacity before you book."},
+      {"tpl": "point", "n": "06", "title": "Undeclared guests can cost you.", "body": "At check-in, the hotel can charge for extra guests or refuse them a place in the room."},
+      {"tpl": "cta", "title": "Book for the real group.", "body": "Compare 2M+ hotels on Resapass. Link in bio."}
+    ],
+    "caption": "Same room, different price for two or three people? That's normal.\n\nMany hotels price a room for a set number of guests. So enter everyone when you search, with children's ages, and read the child policy: some hotels count older children as adults. A cot or extra bed usually needs a request and may be paid at the hotel. Every room has a maximum, and guests who weren't declared can be charged or refused at check-in.\n\nSave this for your next family or group trip.\n\n#hoteltips #familytravel #hotelbooking"
+  },
+  {
+    "id": "w13-02",
+    "date": "2026-12-29",
+    "type": "reel",
+    "caption": "New year, new list of places.\n\nA city break, a week on the beach, somewhere green and quiet: whatever 2027 looks like for you, Resapass searches more than 2 million hotels in one place. No subscription, just pick your dates.\n\nFind your first stay of 2027. Link in bio.\n\n#travel2027 #hotelbooking #travelplanning",
+    "scenes": [
+      {"image": "p140.jpg", "kicker": "2M+ hotels", "title": "Trips for 2027?|Start with one search.", "body": "City, coast or somewhere green."},
+      {"image": "p117.jpg", "title": "A week by the sea.", "body": "Beach towns, big and small."},
+      {"image": "p062.jpg", "title": "Somewhere green.", "body": "Quiet stays far from the city."}
+    ],
+    "end": {"title": "Wherever 2027 goes.|We have a room.", "body": "2M+ hotels on Resapass. Link in bio."}
+  },
+  {
+    "id": "w13-03",
+    "date": "2026-12-30",
+    "type": "carousel",
+    "slides": [
+      {"tpl": "photo", "image": "p001.jpg", "kicker": "Save this for 2027", "title": "Better trips|6 booking habits to keep", "body": "Small habits, calmer trips."},
+      {"tpl": "point", "n": "01", "title": "Compare the total, not the night.", "body": "Look at the full price with taxes and fees before you choose between two hotels."},
+      {"tpl": "point", "n": "02", "title": "Note the cancellation deadline.", "body": "Put the date and time in your calendar the day you book a flexible rate."},
+      {"tpl": "point", "n": "03", "title": "Open the map before the photos.", "body": "Check how far the hotel is from what you came for, on foot or by transport."},
+      {"tpl": "point", "n": "04", "title": "Read the recent reviews.", "body": "The last few months tell you more about a hotel today than reviews from years ago."},
+      {"tpl": "point", "n": "05", "title": "Check names and dates twice.", "body": "The guest name should match the ID of the person who checks in."},
+      {"tpl": "point", "n": "06", "title": "Keep the confirmation offline.", "body": "A screenshot with the address and booking number works when the signal doesn't."},
+      {"tpl": "cta", "title": "Make 2027 a good travel year.", "body": "Compare hotels on Resapass. Link in bio."}
+    ],
+    "caption": "Forget big resolutions. These six habits are enough for better trips in 2027.\n\nCompare the total price, not the nightly rate. Put the cancellation deadline in your calendar. Open the map before the photos. Read the most recent reviews. Check the guest name and dates twice. Keep your confirmation offline for the moment the signal drops.\n\nSave this for your first booking of the year.\n\n#traveltips #hoteltips #travel2027"
+  },
+  {
+    "id": "w13-04",
+    "date": "2026-12-31",
+    "type": "carousel",
+    "slides": [
+      {"tpl": "photo", "image": "p071.jpg", "kicker": "City guide", "title": "Nice|where to stay, by vibe", "body": "5 areas on the Riviera."},
+      {"tpl": "place", "n": "01", "title": "Vieux Nice", "tag": "Old town & markets", "body": "Narrow lanes, the Cours Saleya flower market and the beach a few steps away."},
+      {"tpl": "place", "n": "02", "title": "Promenade des Anglais", "tag": "Sea views", "body": "The long seafront walk along the Baie des Anges, for a room facing the water."},
+      {"tpl": "place", "n": "03", "title": "Carré d'Or", "tag": "Central & shopping", "body": "Between the seafront and the centre, close to shops, restaurants and the tram."},
+      {"tpl": "place", "n": "04", "title": "Le Port", "tag": "Local & foodie", "body": "Around Port Lympia, with colourful facades, bars and a more local feel."},
+      {"tpl": "place", "n": "05", "title": "Cimiez", "tag": "Calm & green", "body": "A quiet hill with gardens, Roman ruins and the Matisse Museum."},
+      {"tpl": "cta", "title": "Which one is yours?", "body": "Compare Nice hotels on Resapass. Link in bio."}
+    ],
+    "caption": "Last guide of the year: Nice, on the French Riviera.\n\nOld lanes and markets? Vieux Nice. A room facing the sea? The Promenade des Anglais. Shops and an easy base for the tram? Carré d'Or. Bars and a local feel? Le Port. Gardens and quiet evenings? Cimiez, up the hill. Trains along the coast also make day trips to Monaco and Antibes easy.\n\nSend this to the person you'd go with.\n\n#nice #frenchriviera #wheretostay"
+  },
+  {
+    "id": "w13-05",
+    "date": "2027-01-01",
+    "type": "reel",
+    "caption": "Happy New Year from all of us at Resapass.\n\nNo alarm, no plan, no rush. Day one is for slow mornings and for wondering where the year will take you. We hope it takes you somewhere good.\n\nWhere does your 2027 start? Tell us in the comments.\n\n#happynewyear #travel2027 #slowtravel",
+    "scenes": [
+      {"image": "p015.jpg", "kicker": "1 January", "title": "Day one.|Slow start.", "body": "No alarm today."},
+      {"image": "p041.jpg", "title": "A whole year ahead.", "body": "365 days of possible trips."},
+      {"image": "p027.jpg", "title": "Where does it start?", "body": "Pick the first place."}
+    ],
+    "end": {"title": "Happy 2027.|Let's go somewhere.", "body": "Your next stay is on Resapass. Link in bio."}
+  },
+  {
+    "id": "w13-06",
+    "date": "2027-01-02",
+    "type": "carousel",
+    "slides": [
+      {"tpl": "photo", "image": "p118.jpg", "kicker": "Travel hack", "title": "Fewer days off|longer trips in 2027", "body": "Plan around public holidays."},
+      {"tpl": "point", "n": "01", "title": "Get your holiday list now.", "body": "Public holidays differ by country, and sometimes by region. Note the 2027 dates."},
+      {"tpl": "point", "n": "02", "title": "Look for Tuesdays and Thursdays.", "body": "Take the Monday or Friday off and one day of leave turns into four days away."},
+      {"tpl": "point", "n": "03", "title": "Holiday next to a weekend?", "body": "Add leave on the other side and a long weekend becomes a short holiday."},
+      {"tpl": "point", "n": "04", "title": "Everyone has the same idea.", "body": "Long weekends get busy. Book early for these dates, when the choice is wider."},
+      {"tpl": "point", "n": "05", "title": "Book flexible, decide later.", "body": "A free cancellation rate lets you hold a room while plans settle."},
+      {"tpl": "point", "n": "06", "title": "Or go where it's not a holiday.", "body": "A place with a normal working week can be calmer than one on a long weekend."},
+      {"tpl": "cta", "title": "Plan the year in one go.", "body": "Free cancellation on most rooms. Link in bio."}
+    ],
+    "caption": "The best travel hack for 2027 costs nothing: a calendar.\n\nNote your public holidays now. When one falls on a Tuesday or a Thursday, one day of leave can give you four days away. When one sits next to a weekend, add days on the other side. These dates get busy, so book early on a free cancellation rate and adjust later.\n\nSave this and plan your year tonight.\n\n#travelhacks #travel2027 #longweekend"
+  },
+  {
+    "id": "w13-07",
+    "date": "2027-01-03",
+    "type": "single",
+    "slides": [
+      {"tpl": "photo", "image": "p100.jpg", "kicker": "This or that", "title": "Travel in 2027|more trips or longer ones?", "body": "Lots of weekends, or one big trip? Tell us in the comments."}
+    ],
+    "caption": "Same number of days off, two ways to use them.\n\nSeveral short breaks spread across the year, or one long trip somewhere far? Both have their fans.\n\nMore trips or longer ones? Tell us in the comments.\n\n#travelquestions #travel2027 #travelgoals"
+  }
+]

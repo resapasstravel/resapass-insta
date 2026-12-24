@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-31",
+  "type": "carousel",
+  "photo_url": "https://raw.githubusercontent.com/resapasstravel/resapass-insta/main/posts/2026-12-31/1.jpg",
+  "caption": "Last guide of the year: Nice, on the French Riviera.\n\nOld lanes and markets? Vieux Nice. A room facing the sea? The Promenade des Anglais. Shops and an easy base for the tram? Carré d'Or. Bars and a local feel? Le Port. Gardens and quiet evenings? Cimiez, up the hill. Trains along the coast also make day trips to Monaco and Antibes easy.\n\nSend this to the person you'd go with.\n\n#nice #frenchriviera #wheretostay",
+  "carousel": [
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/resapasstravel/resapass-insta/main/posts/2026-12-31/1.jpg"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/resapasstravel/resapass-insta/main/posts/2026-12-31/2.jpg"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/resapasstravel/resapass-insta/main/posts/2026-12-31/3.jpg"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/resapasstravel/resapass-insta/main/posts/2026-12-31/4.jpg"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/resapasstravel/resapass-insta/main/posts/2026-12-31/5.jpg"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/resapasstravel/resapass-insta/main/posts/2026-12-31/6.jpg"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/resapasstravel/resapass-insta/main/posts/2026-12-31/7.jpg"
+    }
+  ]
+}
