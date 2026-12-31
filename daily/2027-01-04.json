@@ -1,0 +1,40 @@
+{
+  "date": "2027-01-04",
+  "type": "carousel",
+  "photo_url": "https://raw.githubusercontent.com/resapasstravel/resapass-insta/main/posts/2027-01-04/1.jpg",
+  "caption": "Pay now or pay at the hotel: the choice looks simple, but it changes more than the date on your bank statement.\n\nA pay-later rate can still be non-refundable, because the cancellation rules decide, not the payment date. Your card may still be used to guarantee the booking. At the hotel you usually pay in local currency, with your bank's rate and fees. And the two options can have different totals, so compare them.\n\nSave this for your next booking.\n\n#hoteltips #hotelbooking #travelsmart",
+  "carousel": [
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/resapasstravel/resapass-insta/main/posts/2027-01-04/1.jpg"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/resapasstravel/resapass-insta/main/posts/2027-01-04/2.jpg"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/resapasstravel/resapass-insta/main/posts/2027-01-04/3.jpg"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/resapasstravel/resapass-insta/main/posts/2027-01-04/4.jpg"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/resapasstravel/resapass-insta/main/posts/2027-01-04/5.jpg"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/resapasstravel/resapass-insta/main/posts/2027-01-04/6.jpg"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/resapasstravel/resapass-insta/main/posts/2027-01-04/7.jpg"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/resapasstravel/resapass-insta/main/posts/2027-01-04/8.jpg"
+    }
+  ]
+}

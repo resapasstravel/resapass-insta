@@ -1,0 +1,98 @@
+[
+  {
+    "id": "w14-01",
+    "date": "2027-01-04",
+    "type": "carousel",
+    "slides": [
+      {"tpl": "photo", "image": "p048.jpg", "kicker": "Booking basics", "title": "Pay now or later?|What really changes", "body": "Read the payment terms."},
+      {"tpl": "point", "n": "01", "title": "Two ways to pay for a room.", "body": "Some rates are paid when you book. Others are paid at the hotel, during or after your stay."},
+      {"tpl": "point", "n": "02", "title": "Paying later is not free cancellation.", "body": "A pay-at-hotel rate can still be non-refundable. The cancellation rules decide, not the payment date."},
+      {"tpl": "point", "n": "03", "title": "Your card can still be a guarantee.", "body": "Even when you pay at the hotel, the card details may be used to secure the booking."},
+      {"tpl": "point", "n": "04", "title": "Watch the currency.", "body": "At the hotel you usually pay in local currency, so your bank's exchange rate and fees apply."},
+      {"tpl": "point", "n": "05", "title": "Compare the two totals.", "body": "The same room can have a different price depending on when and how you pay."},
+      {"tpl": "point", "n": "06", "title": "Bring the card you booked with.", "body": "Some hotels ask to see it at check-in. Check the booking conditions before you travel."},
+      {"tpl": "cta", "title": "Know how you pay before you book.", "body": "Compare 2M+ hotels on Resapass. Link in bio."}
+    ],
+    "caption": "Pay now or pay at the hotel: the choice looks simple, but it changes more than the date on your bank statement.\n\nA pay-later rate can still be non-refundable, because the cancellation rules decide, not the payment date. Your card may still be used to guarantee the booking. At the hotel you usually pay in local currency, with your bank's rate and fees. And the two options can have different totals, so compare them.\n\nSave this for your next booking.\n\n#hoteltips #hotelbooking #travelsmart"
+  },
+  {
+    "id": "w14-02",
+    "date": "2027-01-05",
+    "type": "reel",
+    "caption": "How we price a room, in one line: the net rate plus a flat 10%.\n\nWe get net rates from more than 280 suppliers and add the same 10% margin on top. No subscription, no hidden fees, no surprise line at checkout.\n\nSee the price for your next trip. Link in bio.\n\n#hotelbooking #traveltips #resapass",
+    "scenes": [
+      {"image": "p064.jpg", "kicker": "Flat 10%", "title": "How we price|a room, in one line.", "body": "Net rate plus 10%."},
+      {"image": "p107.jpg", "title": "Net rates first.", "body": "From 280+ suppliers."},
+      {"image": "p050.jpg", "title": "Then a flat 10%.", "body": "The same margin, every booking."}
+    ],
+    "end": {"title": "No hidden fees.|Just net + 10%.", "body": "Compare hotels on Resapass. Link in bio."}
+  },
+  {
+    "id": "w14-03",
+    "date": "2027-01-06",
+    "type": "carousel",
+    "slides": [
+      {"tpl": "photo", "image": "p061.jpg", "kicker": "Save this", "title": "Travelling solo?|6 hotel checks first", "body": "Calm arrivals, easy stays."},
+      {"tpl": "point", "n": "01", "title": "Check the walk from transport.", "body": "Look at the route from the station or stop to the door, and how it feels after dark."},
+      {"tpl": "point", "n": "02", "title": "Look at reception hours.", "body": "A 24-hour desk helps with late arrivals, questions and lost keys."},
+      {"tpl": "point", "n": "03", "title": "Read reviews from solo travellers.", "body": "Many review sites let you filter by trip type. Their comments match your trip best."},
+      {"tpl": "point", "n": "04", "title": "Compare single and double rooms.", "body": "A single room is not always cheaper. Check both before you choose."},
+      {"tpl": "point", "n": "05", "title": "Plan to arrive in daylight.", "body": "Finding a new place is easier when it's light, especially on the first night."},
+      {"tpl": "point", "n": "06", "title": "Share your stay with someone.", "body": "Send the hotel name, address and dates to a friend or family member at home."},
+      {"tpl": "cta", "title": "Your trip, your pace.", "body": "Compare 2M+ hotels on Resapass. Link in bio."}
+    ],
+    "caption": "Solo trips are the best way to travel at your own pace. A few checks make the hotel part easy.\n\nLook at the walk from the station after dark. Check if reception is open 24 hours. Filter reviews by solo travellers. Compare single and double rooms, because single isn't always cheaper. Try to arrive in daylight, and send your hotel details to someone at home.\n\nSave this for your next solo trip.\n\n#solotravel #hoteltips #traveltips"
+  },
+  {
+    "id": "w14-04",
+    "date": "2027-01-07",
+    "type": "carousel",
+    "slides": [
+      {"tpl": "photo", "image": "p053.jpg", "kicker": "City guide", "title": "Vienna|where to stay, by vibe", "body": "5 areas in the Austrian capital."},
+      {"tpl": "place", "n": "01", "title": "Innere Stadt", "tag": "Classic & central", "body": "The historic centre, with St. Stephen's Cathedral, the Hofburg and the State Opera."},
+      {"tpl": "place", "n": "02", "title": "Neubau", "tag": "Creative & design", "body": "Independent shops, cafés and studios, next to the MuseumsQuartier."},
+      {"tpl": "place", "n": "03", "title": "Mariahilf", "tag": "Shopping & food", "body": "Mariahilfer Strasse for shopping and the Naschmarkt food market close by."},
+      {"tpl": "place", "n": "04", "title": "Leopoldstadt", "tag": "Green & local", "body": "Across the Danube Canal, with the Prater, its Giant Ferris Wheel and the Augarten."},
+      {"tpl": "place", "n": "05", "title": "Landstrasse", "tag": "Palaces & gardens", "body": "Home to the Belvedere palace, with Wien Mitte station for the airport train."},
+      {"tpl": "cta", "title": "Which one is yours?", "body": "Compare Vienna hotels on Resapass. Link in bio."}
+    ],
+    "caption": "First city guide of 2027: Vienna.\n\nOpera, palaces and coffee houses? Innere Stadt. Small shops and design studios? Neubau. Shopping and the Naschmarkt? Mariahilf. Parks and the Giant Ferris Wheel? Leopoldstadt. The Belvedere and an easy airport train? Landstrasse. The U-Bahn links them all, so every area works for a first visit.\n\nSend this to the person you'd go with.\n\n#vienna #citybreak #wheretostay"
+  },
+  {
+    "id": "w14-05",
+    "date": "2027-01-08",
+    "type": "reel",
+    "caption": "Cold January outside, blue and white on the screen.\n\nIt's a good month to plan the summer: more choice of rooms, and time to compare. Book a free cancellation rate now and you can still change your mind later.\n\nWhere are you spending summer 2027? Tell us in the comments.\n\n#greekislands #summer2027 #travelplanning",
+    "scenes": [
+      {"image": "p146.jpg", "kicker": "January mood", "title": "Grey January?|Think blue and white.", "body": "Summer is closer than it looks."},
+      {"image": "p108.jpg", "title": "Plan it now.", "body": "More rooms to choose from."},
+      {"image": "p103.jpg", "title": "Book flexible.", "body": "Change your mind later."}
+    ],
+    "end": {"title": "Summer starts|in January.", "body": "Free cancellation on most rooms. Link in bio."}
+  },
+  {
+    "id": "w14-06",
+    "date": "2027-01-09",
+    "type": "carousel",
+    "slides": [
+      {"tpl": "photo", "image": "p031.jpg", "kicker": "Travel hack", "title": "Arriving late?|Tell the hotel first", "body": "Avoid a closed door."},
+      {"tpl": "point", "n": "01", "title": "Add your arrival time.", "body": "Put it in the booking request so the hotel knows when to expect you."},
+      {"tpl": "point", "n": "02", "title": "Check the reception hours.", "body": "Small hotels may close the desk at night and send a code or key box instead."},
+      {"tpl": "point", "n": "03", "title": "Delayed? Send a message.", "body": "A short note to the hotel keeps your room ready when a flight or train runs late."},
+      {"tpl": "point", "n": "04", "title": "Save the address offline.", "body": "Keep it in the local language too, ready to show a taxi driver."},
+      {"tpl": "point", "n": "05", "title": "Plan the last few kilometres.", "body": "Night transport runs less often. Check the last train or a taxi rank before you land."},
+      {"tpl": "point", "n": "06", "title": "Ask about late food.", "body": "Room service or a nearby late kitchen can save a hungry first night."},
+      {"tpl": "cta", "title": "Late flight? Easy arrival.", "body": "Compare hotels on Resapass. Link in bio."}
+    ],
+    "caption": "Landing at midnight is fine. Finding a closed reception is not.\n\nAdd your arrival time to the booking. Check the reception hours, because some small hotels close the desk at night and use a code instead. Running late? Message the hotel. Save the address offline, in the local language too, and plan how you get there when night transport is thin.\n\nSave this for your next late flight.\n\n#travelhacks #hoteltips #traveltips"
+  },
+  {
+    "id": "w14-07",
+    "date": "2027-01-10",
+    "type": "single",
+    "slides": [
+      {"tpl": "photo", "image": "p010.jpg", "kicker": "This or that", "title": "Sunrise walk|or sunset drinks?", "body": "Early bird or golden hour? Tell us in the comments."}
+    ],
+    "caption": "One day in a new city, one golden moment to catch.\n\nAn empty street at sunrise, or a terrace with a view at sunset? Both are worth the plan.\n\nSunrise or sunset? Tell us in the comments.\n\n#travelquestions #sunset #travelmoments"
+  }
+]
